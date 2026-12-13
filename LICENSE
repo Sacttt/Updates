@@ -1,79 +1,227 @@
 # PROPRIETARY SOFTWARE LICENSE
-## ALL RIGHTS RESERVED
+## STRICT TERMS OF USE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Sact. All Rights Reserved.
+**Copyright (c) 2026 Sact. All Rights Reserved.**
 
-**THIS SOFTWARE IS PROPRIETARY AND NOT OPEN SOURCE.**
+**THIS SOFTWARE IS PROPRIETARY. IT IS NOT OPEN SOURCE.**
 
-No license, permission, or other rights are granted to any individual, organization, company, developer, or third party except where explicitly authorized in writing by the copyright holder.
+This software, including its source code, architecture, designs, documentation, assets, interfaces, and associated materials, is protected by applicable copyright and intellectual property laws.
 
-### 1. RESTRICTION ON USE
+No rights or permissions are granted to any individual, organization, company, developer, contributor, or third party except where explicitly authorized in writing by the verified copyright holder.
 
-Without prior explicit written authorization from the copyright holder, you may NOT:
+Public availability of this repository does not constitute permission to use, reproduce, modify, distribute, or exploit any part of this software.
 
-- Copy, reproduce, duplicate, or redistribute any portion of this software.
-- Modify, adapt, translate, merge, or create derivative works.
-- Republish, mirror, fork, or distribute this software or its source code.
-- Sell, sublicense, rent, lease, or commercially exploit this software.
-- Repackage, rebrand, or claim ownership of any portion of this project.
-- Use this software or its source code in another commercial or public project.
-- Remove, modify, or conceal copyright notices, ownership information, or licensing restrictions.
+---
 
-### 2. REVERSE ENGINEERING AND CIRCUMVENTION
+## 1. STRICT RESTRICTIONS ON USE
 
-To the maximum extent permitted by applicable law, you may NOT:
+Without prior explicit written authorization from the copyright holder, you are strictly prohibited from:
 
-- Reverse engineer, decompile, disassemble, or attempt to reconstruct proprietary components.
-- Bypass, disable, remove, or circumvent software security mechanisms.
-- Crack, patch, unlock, or otherwise defeat licensing, authentication, or access-control systems.
-- Extract proprietary algorithms, implementation details, or protected components for unauthorized reuse.
-- Develop or distribute unauthorized copies, modified builds, or competing versions derived from this software.
+- Copying, reproducing, duplicating, or extracting any portion of this software.
+- Modifying, editing, adapting, translating, or creating derivative works.
+- Redistributing, publishing, mirroring, or republishing this software.
+- Forking or maintaining unauthorized copies of this project.
+- Selling, sublicensing, renting, leasing, or commercially exploiting this software.
+- Repackaging, rebranding, or presenting this software as your own.
+- Incorporating any portion of this software into another project.
+- Using proprietary source code, algorithms, or implementation details in competing products.
+- Removing, altering, or concealing copyright notices, ownership information, or licensing restrictions.
+- Using this software for purposes outside the scope of explicitly granted written authorization.
 
-### 3. AI-ASSISTED ANALYSIS AND RECONSTRUCTION
+These restrictions apply to the entire project and all protected portions of its contents.
 
-These restrictions apply regardless of the tools or methods used.
+## 2. REVERSE ENGINEERING AND SECURITY CIRCUMVENTION
 
-Unauthorized activities remain prohibited whether performed manually, through automated scripts, artificial intelligence systems, machine-learning models, reverse-engineering agents, code-analysis tools, or other technologies.
+To the maximum extent permitted by applicable law, you may not:
 
-No permission is granted to use AI or automated systems to reconstruct, replicate, bypass protections, generate unauthorized derivative versions, or extract protected proprietary implementation details from this software.
+- Reverse engineer, decompile, disassemble, or reconstruct proprietary components.
+- Bypass, disable, manipulate, or circumvent authentication or licensing mechanisms.
+- Crack, patch, unlock, or defeat software protections.
+- Extract protected algorithms, implementation details, or proprietary functionality.
+- Develop unauthorized replacements, replicas, or derivative versions using protected portions of this software.
+- Circumvent technical restrictions designed to protect the software or its authorized distribution.
+- Distribute instructions, tools, or modified builds intended to facilitate unauthorized circumvention.
 
-Using an AI system does not grant additional rights or exemptions from this license.
+No permission to defeat software protections is granted under this license.
 
-### 4. SOURCE CODE AND DISTRIBUTION
+## 3. AI-ASSISTED ANALYSIS AND UNAUTHORIZED RECONSTRUCTION
 
-Public visibility of this repository on GitHub does not constitute permission to use, copy, modify, distribute, or commercially exploit its contents.
+These restrictions apply regardless of the tools, technologies, or methods used.
 
-Access to the repository is provided solely for viewing purposes unless the copyright holder explicitly grants additional written permission.
+Unauthorized activities remain prohibited whether performed manually or through:
 
-No ownership rights or intellectual property licenses are transferred through repository access.
+- Artificial intelligence systems.
+- Machine-learning models.
+- Automated reverse-engineering agents.
+- AI-powered code analysis tools.
+- Automated source-code reconstruction systems.
+- Scripts, bots, or other automated technologies.
 
-### 5. OWNERSHIP AND INTELLECTUAL PROPERTY
+Without explicit written authorization, you may not use such systems to:
 
-All rights, title, and interest in the software, including its original source code, design, architecture, branding, documentation, and proprietary components, remain with the copyright holder or their respective owners.
+- Reconstruct or replicate protected proprietary components.
+- Generate unauthorized derivative versions of this software.
+- Circumvent authentication, licensing, or security mechanisms.
+- Extract and reuse protected implementation details.
+- Recreate proprietary functionality through unauthorized analysis.
+- Facilitate unauthorized copying, distribution, or exploitation.
 
-Unauthorized use does not transfer ownership or create any license.
+Using artificial intelligence does not grant additional permissions, exemptions, ownership rights, or authorization.
 
-### 6. ENFORCEMENT
+All restrictions remain subject to applicable copyright exceptions and other mandatory legal rights.
 
-Unauthorized use, reproduction, distribution, modification, or circumvention may result in:
+## 4. NO UNAUTHORIZED DISTRIBUTION
 
-- Revocation of any previously granted permissions.
-- Requests for immediate removal of unauthorized copies.
+You may not distribute, upload, mirror, publish, or otherwise make unauthorized copies of this software available through:
+
+- GitHub or other source-code hosting platforms.
+- Personal websites or file-hosting services.
+- Discord servers or other communication platforms.
+- Public or private repositories.
+- Download mirrors or third-party distribution services.
+- Commercial marketplaces or software distribution platforms.
+
+No individual or organization may publish an unauthorized version of this project, regardless of whether the distribution is free or paid.
+
+## 5. NO IMPLIED AUTHORIZATION OR PERSONAL EXCEPTIONS
+
+No individual receives permission to use, copy, modify, distribute, or exploit this software solely because of a personal, professional, social, or historical relationship with the copyright holder.
+
+The following circumstances DO NOT constitute authorization:
+
+- Claiming to be a friend or personal acquaintance of Sact.
+- Claiming to be a former or current developer of the project.
+- Claiming to be a previous contributor, tester, administrator, or collaborator.
+- Claiming to have helped develop, debug, maintain, design, or improve the software.
+- Claiming to have previously had access to the source code.
+- Claiming to have received verbal permission or informal approval.
+- Claiming to have received permission through private messages or conversations.
+- Claiming that another developer, friend, or third party granted authorization.
+- Claiming to represent Sact or the project without independently verifiable authorization.
+- Claiming that previous employment, unpaid development work, friendship, or collaboration automatically establishes ownership.
+- Claiming that public GitHub access grants permission to reuse the software.
+
+**Friendship is not authorization. Previous development involvement is not automatic authorization. Historical access is not an ongoing license.**
+
+No exceptions are granted based solely on personal relationships or previous involvement.
+
+## 6. WRITTEN AUTHORIZATION REQUIREMENT
+
+All permissions must be explicitly granted in writing by Sact, the verified copyright holder, or a properly authorized legal representative.
+
+Any authorization must clearly establish:
+
+1. The identity of the individual or organization receiving permission.
+2. The specific software, files, or components covered.
+3. The intended purpose and permitted scope of use.
+4. Whether modification, redistribution, commercial use, or derivative development is allowed.
+5. The duration and any additional conditions of the authorization.
+
+Permission must never be assumed or inferred through silence, inactivity, repository access, personal relationships, previous contributions, or informal conversations.
+
+Authorization for one individual or organization cannot automatically be transferred to another party.
+
+## 7. NO UNAUTHORIZED OWNERSHIP OR REPRESENTATION CLAIMS
+
+No individual may falsely represent themselves as:
+
+- The owner or co-owner of this project.
+- An officially authorized developer.
+- An authorized distributor or licensing representative.
+- A representative of Sact.
+- An individual authorized to grant licenses or permissions.
+
+Previous involvement in development does not automatically grant ongoing permission to distribute, modify, or commercially exploit the project.
+
+Nothing in this section removes ownership or contribution rights that may independently exist under applicable law or a separate agreement.
+
+## 8. SOURCE CODE AND REPOSITORY ACCESS
+
+Public visibility of this repository on GitHub does not mean this software is open source.
+
+Repository access is provided for viewing purposes only, subject to applicable platform terms and any independently applicable legal rights.
+
+No license is granted to copy, modify, distribute, commercially exploit, or create derivative works from protected project materials.
+
+Any third-party components included in this repository remain subject to their respective licenses and ownership rights.
+
+## 9. INTELLECTUAL PROPERTY AND OWNERSHIP
+
+All rights, title, and interest in the original proprietary portions of this software remain with their respective copyright holders.
+
+This includes, where applicable:
+
+- Original source code.
+- Software architecture and implementation.
+- Proprietary algorithms and systems.
+- Original graphical interfaces and designs.
+- Branding and project identity.
+- Original documentation.
+- Original assets and other protected materials.
+
+No ownership rights are transferred through repository access, downloads, inspection, or previous collaboration.
+
+Nothing in this license claims ownership over third-party materials or independently owned contributions.
+
+## 10. ENFORCEMENT AND LEGAL REMEDIES
+
+Unauthorized activities may result in appropriate enforcement action, including:
+
+- Formal requests to remove unauthorized copies.
 - Copyright infringement claims where legally applicable.
-- Other appropriate legal remedies available under applicable law.
+- Requests for removal of infringing material from hosting platforms.
+- Revocation of permissions where legally permitted.
+- Claims for damages or other available legal remedies.
+- Additional legal action where justified under applicable law.
 
-The copyright holder reserves all rights not expressly granted in writing.
+The copyright holder reserves the right to pursue appropriate remedies for violations of applicable intellectual property laws.
 
-### 7. NO WARRANTY
+Nothing in this section creates automatic penalties or overrides applicable legal procedures.
+
+## 11. NO WARRANTY
 
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
 
-### 8. PERMISSION REQUESTS
+## 12. THIRD-PARTY RIGHTS AND COMPONENTS
 
-For licensing inquiries, commercial permissions, redistribution requests, or other authorized uses, contact the copyright holder directly.
+This license applies only to materials owned or controlled by the copyright holder.
+
+Third-party libraries, dependencies, frameworks, assets, and other externally owned materials may be governed by separate licenses.
+
+Nothing in this license overrides or removes the independent rights of third-party copyright holders.
+
+## 13. RESERVATION OF RIGHTS
+
+All rights not expressly granted in a separate, valid written agreement are reserved by the respective copyright holder.
+
+No implied license, permission, authorization, or transfer of ownership is created by this document.
+
+If any provision of this license is determined to be unenforceable, the remaining provisions shall continue to apply to the maximum extent permitted by applicable law.
+
+---
+
+# FINAL COPYRIGHT NOTICE
 
 **Copyright (c) 2026 Sact.**
+
 **ALL RIGHTS RESERVED.**
-**UNAUTHORIZED USE IS PROHIBITED.**
+
+**PROPRIETARY SOFTWARE — NOT OPEN SOURCE.**
+
+**NO UNAUTHORIZED COPYING.**
+
+**NO UNAUTHORIZED MODIFICATION.**
+
+**NO UNAUTHORIZED REDISTRIBUTION.**
+
+**NO UNAUTHORIZED REVERSE ENGINEERING.**
+
+**NO AI-ASSISTED CIRCUMVENTION.**
+
+**NO FRIENDSHIP OR FORMER-DEVELOPER EXCEPTIONS.**
+
+**WRITTEN AUTHORIZATION REQUIRED.**
+
+All rights reserved by their respective owners.
