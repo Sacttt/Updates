@@ -1,21 +1,79 @@
-MIT License
+# PROPRIETARY SOFTWARE LICENSE
+## ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Sact
+Copyright (c) 2026 Sact. All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+**THIS SOFTWARE IS PROPRIETARY AND NOT OPEN SOURCE.**
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No license, permission, or other rights are granted to any individual, organization, company, developer, or third party except where explicitly authorized in writing by the copyright holder.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+### 1. RESTRICTION ON USE
+
+Without prior explicit written authorization from the copyright holder, you may NOT:
+
+- Copy, reproduce, duplicate, or redistribute any portion of this software.
+- Modify, adapt, translate, merge, or create derivative works.
+- Republish, mirror, fork, or distribute this software or its source code.
+- Sell, sublicense, rent, lease, or commercially exploit this software.
+- Repackage, rebrand, or claim ownership of any portion of this project.
+- Use this software or its source code in another commercial or public project.
+- Remove, modify, or conceal copyright notices, ownership information, or licensing restrictions.
+
+### 2. REVERSE ENGINEERING AND CIRCUMVENTION
+
+To the maximum extent permitted by applicable law, you may NOT:
+
+- Reverse engineer, decompile, disassemble, or attempt to reconstruct proprietary components.
+- Bypass, disable, remove, or circumvent software security mechanisms.
+- Crack, patch, unlock, or otherwise defeat licensing, authentication, or access-control systems.
+- Extract proprietary algorithms, implementation details, or protected components for unauthorized reuse.
+- Develop or distribute unauthorized copies, modified builds, or competing versions derived from this software.
+
+### 3. AI-ASSISTED ANALYSIS AND RECONSTRUCTION
+
+These restrictions apply regardless of the tools or methods used.
+
+Unauthorized activities remain prohibited whether performed manually, through automated scripts, artificial intelligence systems, machine-learning models, reverse-engineering agents, code-analysis tools, or other technologies.
+
+No permission is granted to use AI or automated systems to reconstruct, replicate, bypass protections, generate unauthorized derivative versions, or extract protected proprietary implementation details from this software.
+
+Using an AI system does not grant additional rights or exemptions from this license.
+
+### 4. SOURCE CODE AND DISTRIBUTION
+
+Public visibility of this repository on GitHub does not constitute permission to use, copy, modify, distribute, or commercially exploit its contents.
+
+Access to the repository is provided solely for viewing purposes unless the copyright holder explicitly grants additional written permission.
+
+No ownership rights or intellectual property licenses are transferred through repository access.
+
+### 5. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+All rights, title, and interest in the software, including its original source code, design, architecture, branding, documentation, and proprietary components, remain with the copyright holder or their respective owners.
+
+Unauthorized use does not transfer ownership or create any license.
+
+### 6. ENFORCEMENT
+
+Unauthorized use, reproduction, distribution, modification, or circumvention may result in:
+
+- Revocation of any previously granted permissions.
+- Requests for immediate removal of unauthorized copies.
+- Copyright infringement claims where legally applicable.
+- Other appropriate legal remedies available under applicable law.
+
+The copyright holder reserves all rights not expressly granted in writing.
+
+### 7. NO WARRANTY
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+
+### 8. PERMISSION REQUESTS
+
+For licensing inquiries, commercial permissions, redistribution requests, or other authorized uses, contact the copyright holder directly.
+
+**Copyright (c) 2026 Sact.**
+**ALL RIGHTS RESERVED.**
+**UNAUTHORIZED USE IS PROHIBITED.**
