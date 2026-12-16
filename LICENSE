@@ -225,3 +225,28 @@ If any provision of this license is determined to be unenforceable, the remainin
 **WRITTEN AUTHORIZATION REQUIRED.**
 
 All rights reserved by their respective owners.
+
+12. THIRD-PARTY CREDITS AND ACKNOWLEDGMENTS
+
+The following GitHub repositories and their respective owners are acknowledged for their work, contributions, and associated materials:
+
+Acknowledged Developer and Repositories
+PongooDev — GitHub Profile: https://github.com/PongooDev
+CoreV2 — https://github.com/PongooDev/CoreV2
+Core-Backend — https://github.com/PongooDev/Core-Backend
+Core-ServerAssets — https://github.com/PongooDev/Core-ServerAssets
+
+The original authors, developers, and copyright holders of the referenced repositories retain ownership of their respective original work and intellectual property.
+
+These acknowledgments are provided for attribution and recognition purposes only. They do not constitute a transfer of ownership, an assignment of copyright, or a grant of additional permissions.
+
+Third-Party Ownership and Licensing
+All referenced third-party code, assets, libraries, and materials remain the property of their respective copyright holders.
+Any third-party materials incorporated into this project remain subject to their applicable licenses and terms.
+Nothing in this license grants Sact ownership of third-party intellectual property.
+Nothing in this license removes, overrides, or restricts rights independently granted by third-party licenses.
+Any permissions required to use, modify, or redistribute third-party materials must be obtained in accordance with their respective licensing terms.
+
+Attribution does not imply ownership, endorsement, partnership, or authorization.
+
+All credits are provided in good faith to acknowledge the respective developers and repositories.
